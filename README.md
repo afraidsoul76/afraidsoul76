@@ -1,6 +1,6 @@
-### hey, I'm Prathamesh 🐱
+### hey, I'm Afraid Soul 🐱
 
-<sub>20 y/o · building small full-stack things for the joy of it · open to internships and entry-level SWE roles</sub>
+<sub>20 y/o · building small full-stack things for the joy of it</sub>
 
 ---
 
@@ -36,9 +36,5 @@ Each is a **complete product**: auth, tests, deploy pipeline, README, live demo.
 ### 🌱 currently
 
 Learning modern AI plumbing (RAG, agents, tool-use). Eyeing a toy database or a small language interpreter next to add some systems-depth to the mix.
-
-### 📫 reach out
-
-`prathamhere09` at `gmail` · always happy to talk about interesting projects, small teams, or just cool tech.
 
 <sub>the cat says hi 🐱 · a tiny portfolio, made with ♥</sub>
